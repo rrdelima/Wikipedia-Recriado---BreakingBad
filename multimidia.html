@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimídia e Contato | Breaking Bad Wiki</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="page-container">
+        
+        <header class="site-header">
+            <div class="header-title-container">
+                <img src="https://placehold.co/200x60/004d40/ffb300?text=Breaking+Bad" alt="Logotipo Breaking Bad em blocos químicos verdes" width="200">
+                <span>A enciclopédia definitiva da série</span>
+            </div>
+
+            <div class="wiki-logo-container">
+                <img class="wiki-logo" src="https://unpkg.com/simple-icons@v11/icons/wikipedia.svg" alt="Logotipo oficial da Wikipédia" width="45" height="45">
+            </div>
+        </header>
+
+        <nav class="site-nav" aria-label="Menu Principal">
+            <h2>Navegação</h2>
+            <ul>
+                <li><a href="index.html">Página Principal</a></li>
+                <li><a href="desenvolvimento.html">Desenvolvimento</a></li>
+                <li><a href="elenco.html">Elenco e Personagens</a></li>
+                <li><a href="multimidia.html">Galeria Multimídia</a></li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <section>
+                <h1>Conteúdo Multimídia</h1>
+                <h2>Trailer e Trilhas Sonoras</h2>
+                <p>Assista abaixo ao material promocional em vídeo integrado diretamente do YouTube de forma fluida:</p>
+                
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/HhesaQXLuRY" title="Trailer Oficial de Breaking Bad - Edição de Colecionador" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </section>
+
+            <hr style="border: 0; border-top: 1px solid #333; margin: 40px 0;">
+
+            <section>
+                <h2>Fale Conosco / Espaço do Fã</h2>
+                <p>O que você achou do encerramento da jornada de Heisenberg? Mande sua opinião no formulário abaixo:</p>
+                
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="txt-nome">Nome Completo:</label>
+                        <input type="text" id="txt-nome" name="nome" placeholder="Digite seu nome" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="txt-email">E-mail para Contato:</label>
+                        <input type="email" id="txt-email" name="email" placeholder="seu-email@provedor.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="txt-assunto">Assunto da Mensagem:</label>
+                        <input type="text" id="txt-assunto" name="assunto" placeholder="Ex: Teoria sobre o final da série">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="txt-mensagem">Seu Comentário ou Crítica:</label>
+                        <textarea id="txt-mensagem" name="mensagem" rows="6" placeholder="Escreva aqui sua opinião técnica ou carinhosa sobre as temporadas..."></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit">Enviar Formulário</button>
+                        <button type="reset" style="background-color: #555; margin-left: 10px;">Limpar Tudo</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>&copy; 2026 Projeto Breaking Bad Wiki.</p>
+        </footer>
+    </div>
+</body>
+</html>
